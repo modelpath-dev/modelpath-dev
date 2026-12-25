@@ -1,6 +1,8 @@
 ## Chandan Kumar
 
-I'm a founding AI engineer at [OSVI](https://www.osvi.ai/). I build voice agents for phone calls, with a focus on response time and turn-taking.
+I'm a founding AI engineer at [OSVI](https://www.osvi.ai/), where I build tools for creating and [testing voice and chat agents](https://www.osvi.ai/evals).
+
+My work on search and memory helps agents answer questions using company documents and past conversations. I also built [OSVI's MCP server](https://docs.osvi.ai/mcp/overview) so teams can configure agents and review conversations from Claude.
 
 ### Open source
 
