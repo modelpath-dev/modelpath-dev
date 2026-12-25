@@ -1,8 +1,10 @@
 ## Chandan Kumar
 
-I'm a founding AI engineer at [OSVI](https://www.osvi.ai/), where I build tools for creating and [testing voice and chat agents](https://www.osvi.ai/evals).
+I'm a founding AI engineer at [OSVI](https://www.osvi.ai/), working on speculative speech synthesis and [agent simulations](https://www.osvi.ai/evals). I built [OSVI's MCP server](https://docs.osvi.ai/mcp/overview).
 
-My work on search and memory helps agents answer questions using company documents and past conversations. I also built [OSVI's MCP server](https://docs.osvi.ai/mcp/overview) so teams can configure agents and review conversations from Claude.
+I'm building **self-improving RAG for voice and chat agents**. My pipeline extracts answers from human operators' replies, checks for conflicts with existing knowledge, and indexes only what reviewers approve.
+
+I built a hybrid retriever with pgvector, PostgreSQL full-text search, and reciprocal rank fusion. On [our benchmark](https://www.osvi.ai/blogs/rag-for-hotel-and-hostel-chains), the retrieval hit rate rose from **80.4% to 89.2%** and median search time with a warm cache fell from **545 ms to 2.2 ms**.
 
 ### Open source
 
