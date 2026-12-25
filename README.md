@@ -11,6 +11,9 @@ I built a hybrid retriever with pgvector, PostgreSQL full-text search, and recip
 - [**Distill**](https://github.com/modelpath-dev/Distill) trains a small local model on coding tasks you repeat, like writing commit messages.
 - [**ShieldPrompt**](https://github.com/modelpath-dev/ShieldPrompt) masks personal data in prompts and restores it in the model's reply.
 
-I added [interruption controls](https://github.com/huggingface/speech-to-speech/pull/722) to Hugging Face's speech client and fixed a [batching bug in ESPnet](https://github.com/espnet/espnet/pull/6670).
+### Other contributions
 
-[cml.codes](https://cml.codes/) · [Writing](https://cml.codes/blog) · [Email](mailto:cml.codes@gmail.com)
+[Microsoft](https://github.com/microsoft/apm/pull/3044)&nbsp;· [Hugging&nbsp;Face](https://github.com/huggingface/speech-to-speech/pull/722)&nbsp;· [Alibaba&nbsp;Qwen](https://github.com/QwenAudio/SenseVoice/pull/351)&nbsp;· [DeepSpeed](https://github.com/deepspeedai/DeepSpeed/pull/8583)&nbsp;· [ESPnet](https://github.com/espnet/espnet/pull/6670)&nbsp;· [Superlinked](https://github.com/superlinked/sie/pull/268)&nbsp;· [Strukto.AI](https://github.com/strukto-ai/mirage/pull/1191)&nbsp;· [ARAMIS&nbsp;Lab](https://github.com/aramis-lab/clinicadl/pull/970)\
+[HKUDS](https://github.com/HKUDS/Vibe-Trading/pull/1391)&nbsp;· [TUM-Dev](https://github.com/TUM-Dev/gocast/pull/2078)&nbsp;· [SciSharp](https://github.com/SciSharp/LLamaSharp/pull/1441)&nbsp;· [WalkingLab](https://github.com/walkinglabs/hands-on-modern-rl/pull/87)&nbsp;· [LazyAGI](https://github.com/LazyAGI/LazyLLM/pull/1324)&nbsp;· [Next&nbsp;Level&nbsp;Builder](https://github.com/nextlevelbuilder/goclaw/pull/1582)&nbsp;· [ZX&nbsp;Calculus](https://github.com/zxcalc/zxlive/pull/616)&nbsp;· [All&nbsp;merged&nbsp;PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amodelpath-dev+-user%3Amodelpath-dev&type=pullrequests)
+
+[cml.codes](https://cml.codes/) · [Blog](https://cml.codes/blog) · [Email](mailto:cml.codes@gmail.com)
